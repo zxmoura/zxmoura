@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=A020F0&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile" alt="Typing SVG" />
 </h1>
 
-Hi! I'm João 👋<br>
+Hi! I'm João <br>
 -> 17 years old | System Developer | Brazil
 
 I am a systems developer with a passion for technology. I'm currently delving into web development to become a Full-Stack developer.
